@@ -5,11 +5,11 @@ praw
 
 ## Module in polybar:
 
-`[module/reddit]
-type = custom/script
-interval = 60
-format = <label>
-format-prefix = "  "
-exec = ~/.config/polybar/reddit.py`
+    [module/reddit]
+    type = custom/script
+    interval = 60
+    format = <label>
+    format-prefix = "  "
+    exec = ~/.config/polybar/reddit.py`
 
 
